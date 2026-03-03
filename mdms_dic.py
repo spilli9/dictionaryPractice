@@ -95,6 +95,7 @@ def load_data():
     movie_database = data
     print("Data loaded successfully.")
 
+
 # Main program loop
 while True:
     print("\n==== Movie Database Management System ====\n")
@@ -126,3 +127,4 @@ while True:
         exit()
     else:
         print("Invalid choice. Please try again.")
+

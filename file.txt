@@ -1,0 +1,10 @@
+{
+    "Good Dinosaur": {
+        "genre": "kids",
+        "director": "N/A",
+        "release_date": "2015",
+        "actors": [
+            "N/A"
+        ]
+    }
+}
